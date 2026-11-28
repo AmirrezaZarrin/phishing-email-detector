@@ -1,0 +1,19 @@
+# The virtual environment is rebuilt from requirements.txt, so it never goes on GitHub
+.venv/
+
+# The dataset is big (52 MB) and anyone can download it (see README).
+# features.csv is rebuilt from it with build_features.py
+data/Phishing_Email.csv
+data/features.csv
+
+# Your personal history of checked emails stays on your computer
+output/history.csv
+output/history_pie_chart.png
+
+# Python's auto-generated cache files
+__pycache__/
+*.pyc
+
+# Archives made to share the project (too big for GitHub)
+*.rar
+*.zip
